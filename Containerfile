@@ -1,5 +1,5 @@
 #       !`              @                            ☆ﾟ.*･｡ﾟXeniaOS ﾟ｡･*.ﾟ☆
-#      @```b        @@@@@                         Arch/CachyOS Bootc | Niri
+#      @```b        @@@@@                              Arch Bootc | Niri
 #     @`````@     @/@@@@                         DMS | Gaming On Linux | Bazaar
 #    @@``'))))))))))C@@                       Starship | Ptyxis | Dolphin on Niri
 #   @@@){)))))())))))))                              ☆ﾟ.Flatpaks | FOSS.ﾟ☆

@@ -41,7 +41,7 @@ https://github.com/YaLTeR/niri/assets/1794388/bce834b0-f205-434e-a027-b373495f97
 (Video demo of just base Niri functions via [Niri's maker](https://github.com/YaLTeR/niri) )
 
 # Linux Technical: 
-This is an opinionated gaming-oriented [bootc image](https://github.com/bootc-dev/bootc), an "immutable" linux-based operating system. Featuring the [CachyOS](https://wiki.cachyos.org/features/kernel/) kernel, [Niri](https://github.com/YaLTeR/niri) a tiling window manager, [DMS/Quickshell](https://github.com/AvengeMedia/DankMaterialShell), [Xenia the fox](https://xenia.efi.pages.gay/) in theming, and various other software tweaks and flatpaks that suit my tastes and aesthetics. Its emphasis is on high gaming performance on bootc, and is also suitable for content creation needs (Art/Videos/Audio). It is at least slightly experimental and pioneering new ground with the newness of Arch Bootc vs the well-trod ground of Fedora Bootc. It should end up easier to use and understand for the average user than base Arch/CachyOS, and offers the power of bootc for fearless backups and compatibility with the bootc ecosystem. (You can try out [other](https://bb-directory.github.io/) "operating systems" without reinstalling, [with one simple sentence!](https://docs.bazzite.gg/Installing_and_Managing_Software/Updates_Rollbacks_and_Rebasing/rebase_guide/))
+This is an opinionated gaming-oriented Arch [bootc image](https://github.com/bootc-dev/bootc), an "immutable" linux-based operating system. Featuring the [Niri](https://github.com/YaLTeR/niri) a tiling window manager, [DMS/Quickshell](https://github.com/AvengeMedia/DankMaterialShell), [Xenia the fox](https://xenia.efi.pages.gay/) in theming, and various other software tweaks and flatpaks that suit my tastes and aesthetics. Its emphasis is on high gaming performance on bootc, and is also suitable for content creation needs (Art/Videos/Audio). It is at least slightly experimental and pioneering new ground with the newness of Arch Bootc vs the well-trod ground of Fedora Bootc. It should end up easier to use and understand for the average user than base Arch/CachyOS, and offers the power of bootc for fearless backups and compatibility with the bootc ecosystem. (You can try out [other](https://bb-directory.github.io/) "operating systems" without reinstalling, [with one simple sentence!](https://docs.bazzite.gg/Installing_and_Managing_Software/Updates_Rollbacks_and_Rebasing/rebase_guide/))
 
 
 ## Installation requirements and instructions
@@ -51,7 +51,7 @@ This is an opinionated gaming-oriented [bootc image](https://github.com/bootc-de
 This OS can be used by first installing [Zirconium](https://github.com/zirconium-dev/zirconium) and rebasing with terminal command:
 
 
-`sudo bootc switch ghcr.io/xeniameraki/xeniaos:latest`
+`sudo bootc switch ghcr.io/xeniademonheart/xeniaos:latest`
 
 
 (You may be aware from Bazzite a warning to not rebase between desktop environments. This has to do with KDE -> Gnome, or Gnome -> KDE. Rebasing from KDE or Gnome or Niri Bootc to XeniaOS' Niri base is unproblematic.)
@@ -85,12 +85,12 @@ This OS is only compatible and intended for desktop PCs with AMD/Intel graphics.
 
 
 <p align="center">
-<img alt="Screenshot" src="https://github.com/XeniaMeraki/XeniaOS-G-Euphoria/blob/main/examplescreenshot.png?sanitize=true"/>
+<img alt="Screenshot" src="https://github.com/XeniaDemonheart/XeniaOS-G-Euphoria/blob/main/examplescreenshot.png?sanitize=true"/>
 </p>
 
 
 # Contact and thx
-<img align="right" src="https://github.com/XeniaMeraki/XeniaOS-G-Euphoria/blob/main/prototypelogo_2025_jasper_valery.svg" width="300">
+<img align="right" src="https://github.com/XeniaDemonheart/XeniaOS-G-Euphoria/blob/main/prototypelogo_2025_jasper_valery.svg" width="300">
 
 Developers can currently most easily be reached 
 

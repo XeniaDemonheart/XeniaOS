@@ -1,3 +1,5 @@
+
+
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/XeniaMeraki/XeniaOS-G-Euphoria/blob/main/xeniaos_text_logo_delphic_melody.svg" width="700">
@@ -27,8 +29,9 @@
 </div></h1>
 
 
-<h3 align="center">CachyOS Bootc / Niri / DMS / Xenia / Gaming On Linux</h3>
+<h3 align="center">Arch Bootc / Niri / DMS / Xenia / Gaming On Linux</h3>
 
+# This project is now in an archive-only state and discontinued from development on this fork. You may continue the project or learn from the files here as you wish, I do not recommend using this operating system on an important machine now. I recommend the continuing projects of [Zirconium](https://github.com/zirconium-dev/zirconium) and [Ultramarine Linux](https://ultramarine-linux.org/) for similar projects of similar quality to this one, or hosting friendly devs to the dev of XeniaOS.
 
 # Simple explanation: 
 A free operating system for modern PCs/laptops that plays games well, ones supported by [Linux](https://www.protondb.com/), that uses a [nifty windowing system](https://github.com/YaLTeR/niri) and has cute fox women in wallpapers.
@@ -38,11 +41,11 @@ https://github.com/YaLTeR/niri/assets/1794388/bce834b0-f205-434e-a027-b373495f97
 (Video demo of just base Niri functions via [Niri's maker](https://github.com/YaLTeR/niri) )
 
 # Linux Technical: 
-This is an opinionated gaming-oriented [bootc image](https://github.com/bootc-dev/bootc), an "immutable" linux-based operating system. Featuring the [CachyOS](https://wiki.cachyos.org/features/kernel/) kernel optimizations, [Niri](https://github.com/YaLTeR/niri) a tiling window manager, [DMS/Quickshell](https://github.com/AvengeMedia/DankMaterialShell), [Xenia the fox](https://xenia.efi.pages.gay/) in theming, and various other software tweaks and flatpaks that suit my tastes and aesthetics. Its emphasis is on high gaming performance on bootc, and is also suitable for content creation needs (Art/Videos/Audio). It is at least slightly experimental and pioneering new ground with the newness of Arch Bootc vs the well-trod ground of Fedora Bootc. It should end up easier to use and understand for the average user than base Arch/CachyOS, and offers the power of bootc for fearless backups and compatibility with the bootc ecosystem. (You can try out [other](https://bb-directory.github.io/) "operating systems" without reinstalling, [with one simple sentence!](https://docs.bazzite.gg/Installing_and_Managing_Software/Updates_Rollbacks_and_Rebasing/rebase_guide/))
+This is an opinionated gaming-oriented [bootc image](https://github.com/bootc-dev/bootc), an "immutable" linux-based operating system. Featuring the [CachyOS](https://wiki.cachyos.org/features/kernel/) kernel, [Niri](https://github.com/YaLTeR/niri) a tiling window manager, [DMS/Quickshell](https://github.com/AvengeMedia/DankMaterialShell), [Xenia the fox](https://xenia.efi.pages.gay/) in theming, and various other software tweaks and flatpaks that suit my tastes and aesthetics. Its emphasis is on high gaming performance on bootc, and is also suitable for content creation needs (Art/Videos/Audio). It is at least slightly experimental and pioneering new ground with the newness of Arch Bootc vs the well-trod ground of Fedora Bootc. It should end up easier to use and understand for the average user than base Arch/CachyOS, and offers the power of bootc for fearless backups and compatibility with the bootc ecosystem. (You can try out [other](https://bb-directory.github.io/) "operating systems" without reinstalling, [with one simple sentence!](https://docs.bazzite.gg/Installing_and_Managing_Software/Updates_Rollbacks_and_Rebasing/rebase_guide/))
 
 
 ## Installation requirements and instructions
--AMD/Intel cpu/gpu -V3 cpu possibly -[Secureboot](https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/disabling-secure-boot?view=windows-11) must be off -On a Virtual Machine, [opengl acceleration](https://askubuntu.com/a/1389829) is needed -This OS is not intended for nor should be used by minors
+-AMD/Intel cpu/gpu -[Secureboot](https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/disabling-secure-boot?view=windows-11) must be off -On a Virtual Machine, [opengl acceleration](https://askubuntu.com/a/1389829) is needed
 
 
 This OS can be used by first installing [Zirconium](https://github.com/zirconium-dev/zirconium) and rebasing with terminal command:
@@ -72,16 +75,13 @@ This OS can be used by first installing [Zirconium](https://github.com/zirconium
 - DMS/Quickshell
 
 
-- CachyOS Kernel with cpu optimizations (for V3 cpus)(Bore scheduler)
-
-
 - Content creator software preinstalled (Kdenlive, Krita, Audacity, etc)
 
 
-- You are encouraged to use Bazaar for a majority of your software installs, use flatpaks and appimages whenever possible
+- You are encouraged to use Bazaar as an application "store" for a majority of your software installs
 
 
-This OS is only compatible and intended for desktop PCs with AMD/Intel graphics, and has optimizations for [V3 cpus](https://en.wikipedia.org/wiki/X86-64#Microarchitecture_levels). Nvidia graphics is unsupported by this image and will never be supported directly, a custom image fork of this OS would be allowed and called for and would be the only real way of playing games on XeniaOS with Nvidia GPUs. Please do not ask us directly for support with Nvidia GPUs. We also do not support secureboot because frankly I don't think I should have to take a knee to Microslop and be judged as Worthy via Their certification process.
+This OS is only compatible and intended for desktop PCs with AMD/Intel graphics. Nvidia graphics is unsupported by this image and will never be supported directly, a custom image fork of this OS would be allowed and called for and would be the only real way of playing games on XeniaOS with Nvidia GPUs. Please do not ask us directly for support with Nvidia GPUs. We also do not support secureboot.
 
 
 <p align="center">
@@ -95,13 +95,10 @@ This OS is only compatible and intended for desktop PCs with AMD/Intel graphics,
 Developers can currently most easily be reached 
 
 
-in the [Zirconium Discord](https://discord.gg/mmgNQpxwhW) (a sister project) [XeniaOS channel 18+ only](https://discord.gg/gkZWX4E)
+in the [Zirconium Discord](https://discord.gg/mmgNQpxwhW) under @XeniaDemonheart and @hecknt
 
 
-XeniaOS headed by [Xenia Meraki](https://xeniameraki.com)
-
-
-the transfem package fox
+XeniaOS headed by [Xenia Demonheart](https://xeniademonhe.art/)
 
 
 Special thank yous to [Tulip](https://github.com/tulilirockz) and [hecknt](https://github.com/hecknt) for general help
